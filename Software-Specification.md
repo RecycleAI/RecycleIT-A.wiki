@@ -1,0 +1,21 @@
+# 1. Introduction
+This document defines the specification of the **RecycleIT** software. This software is a part of a larger project to increase the efficiency and accuracy of the recycling process. In the future, we need to replace human workers with robots. This software is the first step for the development of recycling robots.
+
+# 2. Purpose
+The project has the following goals:<br/>
+2.1. We want to reduce the costs of the recycling process.<br/>
+2.2. We need to increase the accuracy of the recycling process by having a reliable automated process.<br/>
+2.3. We need a fast classification process due to the high load of recycled material daily.<br/>
+
+# 3. Features
+The following features are essential in the software:<br/>
+3.1. The software should be able to separate various materials such as glass, Aluminum cans, and plastic.<br/>
+3.1.1. We need to classify different colors of glass and plastic.<br/>
+3.1.2. We need to distinguish different types of plastic.<br/>
+3.2. The operational accuracy of the classification process should not be lower than 95%.<br/>
+3.3. We need to classify objects at least with the rate of 10 Hz.<br/>
+3.4. We need to separate other unexpected objects.<br/>
+
+# 4. Limitations and restrictions
+The project has the following limitations:<br/>
+4.1. We only have 12 week to have the first prototype.<br/>
