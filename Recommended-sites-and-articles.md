@@ -1,6 +1,12 @@
-strategy behind annotation
+strategy behind annotation 
+## 
 https://www.youtube.com/watch?v=pJaM06FG-wQ&t=243s
 
+
+***
+
 detection procedure
+## 
 https://learnopencv.com/plastic-waste-detection-with-deep-learning/
+## 
 https://blog-roboflow-com.cdn.ampproject.org/c/s/blog.roboflow.com/polygons-object-detection/amp/
