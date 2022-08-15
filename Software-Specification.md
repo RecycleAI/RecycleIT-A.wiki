@@ -18,4 +18,8 @@ The following features are essential in the software:<br/>
 
 # 4. Limitations and restrictions
 The project has the following limitations:<br/>
-4.1. We only have 12 week to have the first prototype.<br/>
+4.1. We only have 12 weeks to have the first prototype.<br/>
+4.2. Initially we have up to 100 pictures for each class. <br/>
+4.3. We have a moderate resolution CCD. <br/>
+4.4. There is no need to classify bottle caps. <br/>
+4.5. According to software, an Nvidia Jeston Nano 2GB RAM is just available for this project. <br/>
