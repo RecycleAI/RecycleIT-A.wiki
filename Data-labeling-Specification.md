@@ -17,4 +17,6 @@ Note: plastics have 7 types: PET, HDPE, PVC, LDPE, PP, PS, and Others.
 4. To enhance the dataset, using Augmentation is a must 
 5. It should be considered that all the data have the same size
 6. To avoid confusing object with background, we create a tight bounding box for every object 
+
  
+
