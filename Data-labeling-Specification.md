@@ -10,7 +10,7 @@ Note: plastics have 7 types: PET, HDPE, PVC, LDPE, PP, PS, and Others.
 
 **How to label data ?**
 
-1. We need to have deformed objects in our dataset
+1. We need to have deformed and broken objects in our dataset in addition to dirty ones
 2. Images should be taken from different angles 
 3. The pictures should be taken by placing the object on a dark background
 3. We should remove additional brightness    
