@@ -4,7 +4,8 @@ _**Initially we should look at dataset and label them.**_
 
 1. The dataset spans three main classes: glass, plastic, and metal
 2. Subclasses should be specified according to the type and color of each main class
-Note: plastics have 7 types: PET, HDPE, PVC, LDPE, PP, PS, and Others.
+##
+*Note*: plastics have 7 types: PET, HDPE, PVC, LDPE, PP, PS, and Others.
 
 ![image](https://user-images.githubusercontent.com/110971938/184704316-107bd820-0b07-41b4-90c4-0fdad4cdd1e9.png)
 
