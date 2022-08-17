@@ -10,3 +10,9 @@ detection procedure
 https://learnopencv.com/plastic-waste-detection-with-deep-learning/
 ## 
 https://blog-roboflow-com.cdn.ampproject.org/c/s/blog.roboflow.com/polygons-object-detection/amp/
+
+***
+Waste dataset
+##
+https://github.com/AgaMiko/waste-datasets-review
+##
