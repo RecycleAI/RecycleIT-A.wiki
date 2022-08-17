@@ -12,7 +12,8 @@ The following features are essential in the software:<br/>
 3.1. The software should be able to separate various materials such as glass, Aluminum cans, and plastic.<br/>
 3.1.1. We need to classify different colors of glass and plastic.<br/>
 3.1.2. We need to distinguish different types of plastic.<br/>
-3.2. The operational accuracy of the classification process should not be lower than 95%.<br/>
+3.1.3. We need to define a threshold for category of "others".<br/>
+3.2. The operational accuracy of the classification process should not be lower than 98% for PET classification and 95% for others .<br/>
 3.3. We need to classify objects at least with the rate of 10 Hz.<br/>
 3.4. We need to separate other unexpected objects.<br/>
 
