@@ -16,3 +16,4 @@ Waste dataset
 ##
 https://github.com/AgaMiko/waste-datasets-review
 ##
+https://github.com/garythung/trashnet
