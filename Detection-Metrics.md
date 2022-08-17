@@ -1,4 +1,3 @@
-## Model Evaluation Helper Metrics
 ### 1. Intersection Over Union
 Intersection over Union (IoU) is a metric that quantifies the degree of overlap between two regions.
  IoU metric evaluates the correctness of a prediction. The value ranges from 0 to 1. With the help of IoU threshold value, we can decide whether a prediction is True Positive, False Positive, or False Negative.
