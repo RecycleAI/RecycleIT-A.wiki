@@ -1,11 +1,9 @@
 # Introduction
 
 
-**
 ## Purpose
 
 
-***
 ## Scope
 
 
