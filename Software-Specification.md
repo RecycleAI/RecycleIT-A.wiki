@@ -9,13 +9,23 @@ The project has the following goals:<br/>
 
 # 3. Features
 The following features are essential in the software:<br/>
-3.1. The software should be able to separate various materials such as glass, Aluminum cans, and plastic.<br/>
-3.1.1. We need to classify different colors of glass and plastic.<br/>
-3.1.2. We need to distinguish different types of plastic.<br/>
-3.1.3. We need to define a threshold for category of "others".<br/>
-3.2. The operational accuracy of the classification process should not be lower than 98% for PET classification and 95% for others .<br/>
-3.3. We need to classify objects at least with the rate of 10 Hz.<br/>
-3.4. We need to separate other unexpected objects.<br/>
+3.1.1 The software should be able to separate various materials such as glass, Aluminum cans, and plastic.<br/>
+3.1.2. We need to classify different colors of glass and plastic.<br/>
+3.1.3. We need to distinguish different types of plastic.<br/>
+3.1.4. We need to separate other unexpected objects.<br/>
+3.1.5. We need to define a threshold for the category of "others".<br/>
+
+
+
+3.2.1.  Due to the fact that our project is supervised learning, it is necessary to label all the data and check its correctness with statistical metrics. <br/>
+3.2.2. Time limitation and too much data lead to finding an effective automatic method to label data that should be not only fast but also accurate.<br/>
+3.2.3. According to the business owner's request, the operational accuracy of the classification process should not be lower than 98% for PET classification and 95% for others .<br/>
+3.2.4. We need to classify objects at least with the rate of 10 Hz.<br/>
+ 
+3.3.1. Resolution and size of images should be checked by a precise tool and make any changes if they contradict with the rest of the dataset.<br/>
+3.3.2. Histogram of the image can provide us with better distinguishing and categorizing data. Therefore, it should be checked in advance.<br/>
+3.3.3. To improve performance and accuracy, an image Enhancer needs to operate on the histogram of the image to control contrast and brightness.<br/>
+
 
 # 4. Limitations and restrictions
 The project has the following limitations:<br/>
