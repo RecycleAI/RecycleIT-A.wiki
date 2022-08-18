@@ -1,4 +1,4 @@
-Welcome to the RecycleIT-A wiki!
+RecycleIT is an end-to-end software based on Computer Vision and Artificial Intelligence that facilitates the separation of glass bottles, Aluminum cans, and various plastics. The following document describes the software development procedure.
 
 ### Software Specification
 Software Specification describes our common knowledge and understanding about RecycleIT. Read the **[[Software Specification]]** for more details.
