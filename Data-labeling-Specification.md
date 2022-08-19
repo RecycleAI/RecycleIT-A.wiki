@@ -9,7 +9,8 @@ _**Initially we should look at dataset and label them.**_
 
 ![image](https://user-images.githubusercontent.com/110971938/184704316-107bd820-0b07-41b4-90c4-0fdad4cdd1e9.png)
 
-**How to label data ?**
+***
+_**How to label data ?**_
 
 1. We need to have deformed and broken objects in our dataset in addition to dirty ones
 2. Images should be taken from different angles 
@@ -18,14 +19,39 @@ _**Initially we should look at dataset and label them.**_
 4. To enhance the dataset, using Augmentation is a must 
 5. It should be considered that all the data have the same size
 6. To avoid confusing object with background, we create a tight bounding box for every object 
-
+***
 _**Automatic labeling vs Data annotation tool (https://labelstud.io/)**_
 
-Label Studio is one of the most flexible data annotation tools. Here we annotate a bottle with this labeling system:
+Label Studio is one of the most flexible data annotation tools. Let's see how we can label our own dataset:
+1. Install label studio (https://labelstud.io/guide/install.html)
+As you can see in this site there is a variety of methods according to your software and preferences.
 
-![pet2n](https://user-images.githubusercontent.com/110971938/185565431-9f240819-8233-44ab-99ec-59b99ac5dcf1.png)
-![petn](https://user-images.githubusercontent.com/110971938/185566894-e42eb9ae-0150-4dc1-bec0-3bfe5903abfe.png)
 
+Note:[Server requirements](https://labelstud.io/guide/install.html#Server-requirements): Use a minimum of 8GB RAM, but 16GB RAM is recommended.
+
+
+2. Start Label Studio with label-studio command. 
+3. Sign up with an email address and password that you create.
+4. Click Create to create a project and start labeling data.
+
+![create project](https://user-images.githubusercontent.com/110971938/185667929-51a687f8-3d99-4630-a397-bdb327b304d0.png)
+
+5. Click Data Import and upload the data files that you want to use. If you want to use data from a local directory, cloud storage 
+
+![2 import](https://user-images.githubusercontent.com/110971938/185668729-93164194-c7c6-4fa0-b4e9-06b0172faa1c.png)
+
+
+7. Click Labeling Setup and choose a template and customize the label names for your use case.
+
+![temple](https://user-images.githubusercontent.com/110971938/185669606-3c38862b-97ae-43d6-b4ac-dbb70d198f4f.png)
+
+
+8. Click Save to save your project.
+##
+Here we annotate a bottle with this labeling system:
+
+![pet2n](https://user-images.githubusercontent.com/110971938/185668817-f23c6425-39e6-47ec-86a6-f971f1dd4f6d.png)
+![petn](https://user-images.githubusercontent.com/110971938/185668839-42e8b003-47ff-49f8-9f61-fd166f25ac0b.png)
 
 
 To know how to use this labeling system, take a look at this guide:
