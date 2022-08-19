@@ -11,6 +11,7 @@ _**Initially we should look at dataset and label them.**_
 
 ***
 _**How to label data ?**_
+Before dive into labeling system we should take a look at dataset and its requirements:
 
 1. We need to have deformed and broken objects in our dataset in addition to dirty ones.
 2. Images should be taken from different angles in case they have been deformed or broken.
@@ -59,13 +60,11 @@ According to the above picture, some of the icons are not available. It means th
 ##
 Here we annotate a bottle with this labeling system:
 
-![pet2n](https://user-images.githubusercontent.com/110971938/185668817-f23c6425-39e6-47ec-86a6-f971f1dd4f6d.png)
-![petn](https://user-images.githubusercontent.com/110971938/185668839-42e8b003-47ff-49f8-9f61-fd166f25ac0b.png)
-
+![temple](https://user-images.githubusercontent.com/110971938/185710037-5071fd3c-61da-4137-a950-4ab3a1c661ec.png)
 
 To know how to use this labeling system, take a look at this guide:
 https://www.youtube.com/watch?v=UUP_omOSKuc
 
 
-Apart from this method we should prioritized automatic labeling, because as it is blindingly clear for large dataset the above method squanders time as well as energy.   
+Apart from this method we should prioritized automatic labeling, because as it is blindingly clear for large dataset the above method squanders time as well as energy.
 
