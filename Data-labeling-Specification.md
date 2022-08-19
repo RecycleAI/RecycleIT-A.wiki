@@ -11,6 +11,7 @@ _**Initially we should look at dataset and label them.**_
 
 ***
 _**How to label data ?**_
+
 Before dive into labeling system we should take a look at dataset and its requirements:
 
 1. We need to have deformed and broken objects in our dataset in addition to dirty ones.
@@ -24,18 +25,20 @@ Before dive into labeling system we should take a look at dataset and its requir
 - 7.2. Omit background
 - 7.3. Mask object
 - 7.4. Edge Detection
+8. Initial form of data is image, but it should be converted to other required formats with regard to detection method.
+9. 
 ***
-_**Automatic labeling vs Data annotation tool (https://labelstud.io/)**_
 
-Label Studio is one of the most flexible data annotation tools. Let's see how we can label our own dataset:
+There are two common method for labeling:
+- Manual
+- Automatic
+##
+_**Manual labeling system**_
+
+Here we utilize Label Studio (https://labelstud.io/) which is one of the most flexible data annotation tools for labeling and exploring multiple types of data. we enjoy to perform different types of labeling with many data formats.
+
+Let's see how we can label our own dataset:
 1. Install label studio (https://labelstud.io/guide/install.html)
-
-As you can see in this site there is a variety of methods according to your software and preferences.
-
-
-Note:[Server requirements](https://labelstud.io/guide/install.html#Server-requirements): Use a minimum of 8GB RAM, but 16GB RAM is recommended.
-
-
 2. Start Label Studio with label-studio command. 
 3. Sign up with an email address and password that you create.
 4. Click Create to create a project and start labeling data.
@@ -66,5 +69,6 @@ To know how to use this labeling system, take a look at this guide:
 https://www.youtube.com/watch?v=UUP_omOSKuc
 
 
+_**Automatic labeling**_
 Apart from this method we should prioritized automatic labeling, because as it is blindingly clear for large dataset the above method squanders time as well as energy.
 
