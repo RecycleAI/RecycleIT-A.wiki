@@ -70,5 +70,6 @@ https://www.youtube.com/watch?v=UUP_omOSKuc
 
 
 _**Automatic labeling**_
+
 Apart from this method, we prioritize automatic labeling, because as it is blindingly clear for large datasets the above method squanders time as well as energy.
 
