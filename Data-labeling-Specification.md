@@ -12,18 +12,23 @@ _**Initially we should look at dataset and label them.**_
 ***
 _**How to label data ?**_
 
-1. We need to have deformed and broken objects in our dataset in addition to dirty ones
-2. Images should be taken from different angles 
-3. The pictures should be taken by placing the object on a dark background
-3. We should remove additional brightness    
-4. To enhance the dataset, using Augmentation is a must 
-5. It should be considered that all the data have the same size
-6. To avoid confusing object with background, we create a tight bounding box for every object 
+1. We need to have deformed and broken objects in our dataset in addition to dirty ones.
+2. Images should be taken from different angles in case they have been deformed or broken.
+3. The pictures should be taken by placing the object on a dark background.
+4. We should regulate brightness and contrast.    
+5. To enhance the dataset, using Augmentation method is a must. 
+6. It should be considered that all the data have the same size and resolution.
+7. To avoid confusing object with background, we can use one or some of following methods: 
+- 7.1. Create a tight bounding box for every object 
+- 7.2. Omit background
+- 7.3. Mask object
+- 7.4. Edge Detection
 ***
 _**Automatic labeling vs Data annotation tool (https://labelstud.io/)**_
 
 Label Studio is one of the most flexible data annotation tools. Let's see how we can label our own dataset:
 1. Install label studio (https://labelstud.io/guide/install.html)
+
 As you can see in this site there is a variety of methods according to your software and preferences.
 
 
@@ -34,18 +39,23 @@ Note:[Server requirements](https://labelstud.io/guide/install.html#Server-requir
 3. Sign up with an email address and password that you create.
 4. Click Create to create a project and start labeling data.
 
-![create project](https://user-images.githubusercontent.com/110971938/185671101-8852c22c-cad2-4db7-96dc-bae1d91dc18b.png)
+![create project](https://user-images.githubusercontent.com/110971938/185685055-1ef95159-ac89-49f0-9568-b727d7c278aa.png)
 
-5. Click Data Import and upload the data files that you want to use. If you want to use data from a local directory, cloud storage 
+5. Click Data Import and upload the data files that you want to use. 
 
-![2 import](https://user-images.githubusercontent.com/110971938/185671070-e8e27553-00e1-4775-95be-96ffd7e871ad.png)
+![2 import](https://user-images.githubusercontent.com/110971938/185684917-b19af026-2f04-4c7f-a0cf-88b17de17383.png)
+
+6. Click Labeling Setup and choose a template and customize the label names for your use case.
 
 
-7. Click Labeling Setup and choose a template and customize the label names for your use case.
+![label](https://user-images.githubusercontent.com/110971938/185680341-248c9cb8-0edf-4134-9fe9-cc31c6e31cdb.png)
 
-![temple](https://user-images.githubusercontent.com/110971938/185671136-af3cac27-1429-4992-aa70-8b8dab0a5577.png)
 
 8. Click Save to save your project.
+
+![save](https://user-images.githubusercontent.com/110971938/185680447-1364dd22-3c22-40cb-83dd-452cde854feb.png)
+
+According to the above picture, some of the icons are not available. It means that we should consider our project and requirements and then choose appropriate labeling method.  
 ##
 Here we annotate a bottle with this labeling system:
 
@@ -56,5 +66,6 @@ Here we annotate a bottle with this labeling system:
 To know how to use this labeling system, take a look at this guide:
 https://www.youtube.com/watch?v=UUP_omOSKuc
 
-The problem this method may have is squandering time as well as energy. Thus, using automatic labeling is preferable.   
+
+Apart from this method we should prioritized automatic labeling, because as it is blindingly clear for large dataset the above method squanders time as well as energy.   
 
