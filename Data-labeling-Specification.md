@@ -19,5 +19,17 @@ _**Initially we should look at dataset and label them.**_
 5. It should be considered that all the data have the same size
 6. To avoid confusing object with background, we create a tight bounding box for every object 
 
- 
+_**Automatic labeling vs Data annotation tool (https://labelstud.io/)**_
+
+Label Studio is one of the most flexible data annotation tools. Here we annotate a bottle with this labeling system:
+
+![pet2n](https://user-images.githubusercontent.com/110971938/185565431-9f240819-8233-44ab-99ec-59b99ac5dcf1.png)
+![petn](https://user-images.githubusercontent.com/110971938/185566894-e42eb9ae-0150-4dc1-bec0-3bfe5903abfe.png)
+
+
+
+To know how to use this labeling system, take a look at this guide:
+https://www.youtube.com/watch?v=UUP_omOSKuc
+
+The problem this method may have is squandering time as well as energy. Thus, using automatic labeling is preferable.   
 
