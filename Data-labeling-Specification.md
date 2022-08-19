@@ -16,11 +16,11 @@ Before diving into the labeling system, we should take a look at the dataset and
 
 1. We need to have deformed and broken objects in our dataset in addition to dirty ones.
 2. Images should be taken from different angles in case they have been deformed or broken.
-3. The pictures should be taken by placing the object on a dark background.
-4. We should regulate brightness and contrast.    
-5. To enhance the dataset, using the Augmentation method is a must. 
-6. It should be considered that all the data have the same size and resolution.
-7. To avoid confusing objects with background, we can use one or some of the following methods: 
+3. We should regulate brightness and contrast.    
+4. To enhance the dataset, using the Augmentation method is a must. 
+5. It should be considered that all the data have the same size and resolution.
+6. The pictures should be taken by placing the object on a dark background.
+7. To avoid confusing objects with bright background, we can use one or some of the following methods: 
 - 7.1. Create a tight bounding box for every object 
 - 7.2. Omit background
 - 7.3. Mask object
