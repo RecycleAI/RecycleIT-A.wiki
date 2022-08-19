@@ -1,6 +1,6 @@
 _**Recycling is vital for a sustainable and clean environment. We use just 481.6 billion plastic bottles every year and only about 9% of them are recycled.**_
 _**In this project, we’ll look at how computer vision can be used to identify different types of plastics, glass, and metal from Household waste.**_
-_**Initially we should look at dataset and label them.**_
+_**Initially we should look at the dataset and label them.**_
 
 1. The dataset spans three main classes: glass, plastic, and metal
 2. Subclasses should be specified according to the type and color of each main class
@@ -12,34 +12,34 @@ _**Initially we should look at dataset and label them.**_
 ***
 _**How to label data ?**_
 
-Before dive into labeling system we should take a look at dataset and its requirements:
+Before diving into the labeling system, we should take a look at the dataset and its requirements:
 
 1. We need to have deformed and broken objects in our dataset in addition to dirty ones.
 2. Images should be taken from different angles in case they have been deformed or broken.
 3. The pictures should be taken by placing the object on a dark background.
 4. We should regulate brightness and contrast.    
-5. To enhance the dataset, using Augmentation method is a must. 
+5. To enhance the dataset, using the Augmentation method is a must. 
 6. It should be considered that all the data have the same size and resolution.
-7. To avoid confusing object with background, we can use one or some of following methods: 
+7. To avoid confusing objects with background, we can use one or some of the following methods: 
 - 7.1. Create a tight bounding box for every object 
 - 7.2. Omit background
 - 7.3. Mask object
 - 7.4. Edge Detection
-8. Initial form of data is image, but it should be converted to other required formats with regard to detection method.
+8. Initial form of data is an image, but it should be converted to other required formats concerning to the detection method.
 9. 
 ***
 
-There are two common method for labeling:
+There are two common methods for labeling:
 - Manual
 - Automatic
 ##
 _**Manual labeling system**_
 
-Here we utilize Label Studio (https://labelstud.io/) which is one of the most flexible data annotation tools for labeling and exploring multiple types of data. we enjoy to perform different types of labeling with many data formats.
+Here we utilize Label Studio (https://labelstud.io/) which is one of the most flexible data annotation tools for labeling and exploring multiple types of data. we enjoy performing different types of labeling with many data formats.
 
-Let's see how we can label our own dataset:
+Let's see how we can label our dataset:
 1. Install label studio (https://labelstud.io/guide/install.html)
-2. Start Label Studio with label-studio command. 
+2. Start Label Studio with the label-studio command. 
 3. Sign up with an email address and password that you create.
 4. Click Create to create a project and start labeling data.
 
@@ -59,7 +59,7 @@ Let's see how we can label our own dataset:
 
 ![save](https://user-images.githubusercontent.com/110971938/185680447-1364dd22-3c22-40cb-83dd-452cde854feb.png)
 
-According to the above picture, some of the icons are not available. It means that we should consider our project and requirements and then choose appropriate labeling method.  
+According to the above picture, some of the icons are not available. It means that we should consider our project and requirements and then choose the appropriate labeling method.  
 ##
 Here we annotate a bottle with this labeling system:
 
@@ -70,5 +70,5 @@ https://www.youtube.com/watch?v=UUP_omOSKuc
 
 
 _**Automatic labeling**_
-Apart from this method we should prioritized automatic labeling, because as it is blindingly clear for large dataset the above method squanders time as well as energy.
+Apart from this method, we prioritize automatic labeling, because as it is blindingly clear for large datasets the above method squanders time as well as energy.
 
