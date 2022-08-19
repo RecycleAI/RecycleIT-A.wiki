@@ -41,7 +41,7 @@ Let's see how we can label our dataset:
 1. Install label studio (https://labelstud.io/guide/install.html)
 2. Start Label Studio with the label-studio command. 
 3. Sign up with an email address and password that you create.
-4. Click Create to create a project and start labeling data.
+4. Click to create a project and start labeling data.
 
 ![create project](https://user-images.githubusercontent.com/110971938/185685055-1ef95159-ac89-49f0-9568-b727d7c278aa.png)
 
