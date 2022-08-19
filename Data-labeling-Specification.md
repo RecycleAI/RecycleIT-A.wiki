@@ -34,17 +34,16 @@ Note:[Server requirements](https://labelstud.io/guide/install.html#Server-requir
 3. Sign up with an email address and password that you create.
 4. Click Create to create a project and start labeling data.
 
-![create project](https://user-images.githubusercontent.com/110971938/185667929-51a687f8-3d99-4630-a397-bdb327b304d0.png)
+![create project](https://user-images.githubusercontent.com/110971938/185671101-8852c22c-cad2-4db7-96dc-bae1d91dc18b.png)
 
 5. Click Data Import and upload the data files that you want to use. If you want to use data from a local directory, cloud storage 
 
-![2 import](https://user-images.githubusercontent.com/110971938/185668729-93164194-c7c6-4fa0-b4e9-06b0172faa1c.png)
+![2 import](https://user-images.githubusercontent.com/110971938/185671070-e8e27553-00e1-4775-95be-96ffd7e871ad.png)
 
 
 7. Click Labeling Setup and choose a template and customize the label names for your use case.
 
-![temple](https://user-images.githubusercontent.com/110971938/185669606-3c38862b-97ae-43d6-b4ac-dbb70d198f4f.png)
-
+![temple](https://user-images.githubusercontent.com/110971938/185671136-af3cac27-1429-4992-aa70-8b8dab0a5577.png)
 
 8. Click Save to save your project.
 ##
