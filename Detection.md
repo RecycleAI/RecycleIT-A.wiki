@@ -79,18 +79,18 @@ An object detector solves two subsequent tasks:
 
 2. Classify every single object and estimate its size with a bounding box.
 
-### Two-stage detectors
+**1. Two-stage detectors**
 
 * The two-stage architecture involves (1) object region proposal with conventional Computer Vision methods or deep networks, followed by (2) object classification based on features extracted from the proposed region with bounding-box regression.
 * Two-stage methods achieve the highest detection accuracy but are typically slower. Because of the many inference steps per image, the performance (frames per second) is not as good as one-stage detectors.
 * Various two-stage detectors include region convolutional neural network (RCNN), with evolutions Faster R-CNN or Mask R-CNN. The latest evolution is the granulated RCNN (G-RCNN)
 
-### One-stage detectors
+**2. One-stage detectors**
 * One-stage object detectors prioritize inference speed and are super fast but not as good at recognizing irregularly shaped objects or a group of small objects.
 * The most popular one-stage detectors include the YOLO, SSD, and RetinaNet. The latest real-time detectors are YOLOv4-Scaled (2020) and YOLOR (2021). View the benchmark comparisons below.
 * The main advantage of single-stage is that those algorithms are generally faster than multi-stage detectors and structurally simpler.
 
-### Comparison above different types of detection algorithms
+**3. Comparison above different types of detection algorithms**
 Frames per second
 
 <img src="https://miro.medium.com/max/875/1*EQKFp_c6jMYcDZbIwbEOzA.png"  width="460">
