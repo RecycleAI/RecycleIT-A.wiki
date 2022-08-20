@@ -1,3 +1,4 @@
+# Detection Metrics
 **1. Intersection Over Union**
 
 Intersection over Union (IoU) is a metric that quantifies the degree of overlap between two regions.
@@ -68,3 +69,4 @@ Mean average recall is defined as the mean of AR across all K classes.
 
 The inference time is how long is takes for a forward propagation. To get the number of Frames per Second, we divide 1/inference time.
 
+Detection Models
