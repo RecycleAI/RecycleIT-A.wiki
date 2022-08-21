@@ -26,8 +26,8 @@ The scope of this document is as follows:
 ## 2.2 User interface
 
 
-## 2.3 Performance
-
+## 2.3 Performance requirements
+* Frequency of line is 10 HZ, e.g. time of inference should be less than 100 ms
 
 ## 2.4 Accuracy
 * Accuracy of classification excluding PET needs to be more than 95%
