@@ -109,4 +109,4 @@ Models with hieghest MAP
 
 Comparison of two-stage and one-stage detection models
 
-<img src="" width="650">
+https://www.researchgate.net/figure/Performance-comparison-of-various-object-detection-models_fig5_349960212
