@@ -106,3 +106,7 @@ Models with lowest inference time
 Models with hieghest MAP
 
 <img src="https://viso.ai/wp-content/uploads/2021/02/best-performing-real-time-object-detection-algorithms-2021.jpg" width="650">
+
+Comparison of two-stage and one-stage detection models
+
+<img src="" width="650">
