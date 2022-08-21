@@ -30,7 +30,8 @@ The scope of this document is as follows:
 
 
 ## 2.4 Accuracy
-
+* Accuracy of classification excluding PET needs to be more than 95%
+* Accuracy of PET classification needs to be more than 98%
 
 ## 2.5 Attributes
 
