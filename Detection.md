@@ -110,3 +110,11 @@ Models with hieghest MAP
 Comparison of two-stage and one-stage detection models
 
 https://www.researchgate.net/figure/Performance-comparison-of-various-object-detection-models_fig5_349960212
+
+Memory usage
+
+<img src="https://miro.medium.com/max/875/1*yFgDeWPB68YncH4KrQL2eQ.png" width="650">
+
+GPU time
+
+<img src="https://miro.medium.com/max/875/1*ggo4DyEbTxsGvJENC90u1A.png" width="650">
