@@ -53,7 +53,7 @@ The scope of this document is as follows:
 * A database specific to our country should be collected
 * Data should be collected through telegram bot, surveys, web scraping, ...
 * Dataset should be cleaned and preprocessed before feeding it to model
-- * The brightness should be normalized 
+  - The brightness should be normalized 
 * Dataset should be diverse
 
 ## 2.10 Labeling Requirements
