@@ -45,7 +45,6 @@ The scope of this document is as follows:
 * Memory
 
 ## 2.7 Attributes
-* The color of the conveyor belt is gray
 
 ## 2.8 User interface
 * There should be an appropriate user interface for communication between operator and system
