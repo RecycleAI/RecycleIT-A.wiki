@@ -19,32 +19,48 @@ The scope of this document is as follows:
 
 # 2 Overall description
 
-
-## 2.1 Functional Requirements
-* Garbage position has to be determined throughout detection proccess
-* Plastic objects has to be classified according to the color
-
-## 2.2 Non functional Requirements
+## 2.1 Non functional Requirements
 * Reliability
 * Maintainability
 
-## 2.3 Performance requirements
+## 2.2 Functional Requirements
+* Garbage position has to be determined through detection proccess
+* Plastic objects has to be classified according to the color
+
+### 2.2.1 Performance Requirements
 * Frequency of line is 10 HZ, e.g. time of inference should be less than 100 ms
 
-## 2.4 Accuracy
+### 2.2.2 Accuracy
 * Accuracy of classification excluding PET needs to be more than 95%
 * Accuracy of PET classification needs to be more than 98%
 
-## 2.5 Detection requirements
+### 2.2.3 Detection Requirements
 * Detection Model has to be determined
 * Dataset should be transformed to a object detection format
 * A source model for transfer learning has to be selected
+* An anomaly detector should be modeled
+* A threshold should be determined according to our purpose
+
+### 2.2.4 Design constraints
+* GPU
+* Memory
+
+### 2.2.5 Attributes
+* The color of Conveyor belt is gray
+
+### 2.2.6 User interface
+* There should be an appropriate user interface for communication between operator and system
+
+### 2.2.7 Dataset Requirements
+* A database specific to our country should be collected
+* Data should be collected through telegram bot, surveys, webscraping, ...
+* Dataset should be cleaned and preproccessed before feeding it to model
+- * The brightness should be normalized 
+* Dataset should be diverse
 
 
-## 2.6 Design constraints
+## 2.2.8 Labling Requirements
+* Labling proccess should be automated
 
-## 2.7 Attributes
-
-## 2.8 User interface
 
 # 3 Appendix
