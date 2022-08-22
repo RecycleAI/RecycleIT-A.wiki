@@ -13,6 +13,12 @@ The scope of this document is as follows:
 
 ## 1.3 Definitions
 
+Operator : a person who interact with software to get reports or manage software settings.
+Dataset : set of categorized image obtained from various sources to train machine learning models.
+Anomaly : object which type is match  with others category ??
+Classification : process of determining object category by machine learning model(s)
+Detection : process of finding an object in an image by AI
+Accuracy : the proportion of correct predicted categories in all predictions
 
 ## 1.4 Overview
 
@@ -24,6 +30,8 @@ The scope of this document is as follows:
 * Maintainability
 
 ## 2.2 Functional Requirements
+*Object category has to be determined at the end of line ( 7 type for plastics: PET, HDPE, PVC, LDPE, PP, PS, and glass , Aluminum and  Others.)
+*Object color has to be determined at the end of line (color category for each main type has to be defined)
 * Object position has to be determined through detection process
 
 ## 2.3 Performance Requirements
