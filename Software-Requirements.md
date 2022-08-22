@@ -51,7 +51,7 @@ The scope of this document is as follows:
 
 ## 2.9 Dataset Requirements
 * A database specific to our country should be collected
-* The dataset should be a collection of deformed and dirty objects
+* Dataset should also include deformed and dirty objects
 * Data should be collected through telegram bot, surveys, web scraping, ...
 * Dataset should be cleaned and preprocessed before feeding it to model
   - The brightness should be normalized 
