@@ -20,11 +20,13 @@ The scope of this document is as follows:
 # 2 Overall description
 
 
-## 2.1 Functionality
+## 2.1 Functional Requirements
+* Garbage position has to be determined throughout detection proccess
+* Plastic objects has to be classified according to the color
 
-
-## 2.2 User interface
-
+## 2.2 Non functional Requirements
+* Reliability
+* Maintainability
 
 ## 2.3 Performance requirements
 * Frequency of line is 10 HZ, e.g. time of inference should be less than 100 ms
@@ -33,10 +35,16 @@ The scope of this document is as follows:
 * Accuracy of classification excluding PET needs to be more than 95%
 * Accuracy of PET classification needs to be more than 98%
 
-## 2.5 Attributes
+## 2.5 Detection requirements
+* Detection Model has to be determined
+* Dataset should be transformed to a object detection format
+* A source model for transfer learning has to be selected
 
 
 ## 2.6 Design constraints
 
+## 2.7 Attributes
+
+## 2.8 User interface
 
 # 3 Appendix
