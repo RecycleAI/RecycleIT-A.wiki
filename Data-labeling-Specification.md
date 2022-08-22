@@ -26,7 +26,7 @@ Before diving into the labeling system, we should take a look at the dataset and
 - 7.3. Mask object
 - 7.4. Edge Detection
 8. The initial form of data is an image, but it should be converted to other required formats concerning the detection method.
-9. We should collect balanced and diverse dataset for each categories.
+9. We should collect a balanced and diverse dataset for each category.
 ***
 
 There are two common methods for labeling:
