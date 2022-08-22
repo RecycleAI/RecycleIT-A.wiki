@@ -37,7 +37,7 @@ The scope of this document is as follows:
 * Detection Model has to be determined
 * Dataset should be transformed to an object detection format
 * A source model for transfer learning has to be selected
-* An anomaly detector should be modeled
+* Two anomaly detectors should be modeled. One ought to perform detection task on raw data and there is a second detector on final dataset.
 * A threshold should be determined according to our purpose
 
 ## 2.6 Design constraints
@@ -54,13 +54,15 @@ The scope of this document is as follows:
 * Dataset should also include deformed and dirty objects
 * Data should be collected through telegram bot, surveys, web scraping, ...
 * Dataset should be cleaned and preprocessed before feeding it to model
-  - The brightness should be normalized 
+  - The brightness and resolution should be normalized 
 * Dataset should be diverse
 
 ## 2.10 Labeling Requirements
 * Labeling process should be automated
+* Manual labeling have to be performed by Label Studio
 
 ## 2.10 Classification Requirements
-* Plastic objects have to be classified according to the color
+* Plastic objects have to be classified according to the type and color
+* A method to change the format of data should be determined according to classification model
 
 # 3 Appendix
