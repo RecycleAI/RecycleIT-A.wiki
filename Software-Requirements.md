@@ -68,6 +68,6 @@ The scope of this document is as follows:
 * Labeling process should be automated
 * Manual labeling have to be performed by Label Studio
 
-## 2.10 Classification Requirements
+## 2.11 Classification Requirements
 * Plastic objects have to be classified according to the type and color
 * A method to change the format of data should be determined according to the classification model
