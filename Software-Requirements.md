@@ -13,6 +13,8 @@ The scope of this document is as follows:
 
 ## 1.3 Definitions
 
+ * Functional Requirements: Something the system must do. The functional requirement concept can also be understood through reviewing the system in terms of inputs and outputs. 
+ * Non-Functional Requirements: Requirements that describe how the system works. Non functional requirements are focused on how the system goes about delivering a specific function.
  * Operator: a person who interacts with software to get reports or manage software settings.
  * Dataset: a set of the categorized images obtained from various sources to train machine learning models.
  * Anomaly: any object that is out of our target category and belongs to others.
