@@ -15,8 +15,8 @@ The scope of this document is as follows:
 
  * Operator: a person who interacts with software to get reports or manage software settings.
  * Dataset: a set of the categorized images obtained from various sources to train machine learning models.
- * Anomaly: object which type is matched with others category ??
- * Classification: process of determining object category by machine learning model(s)
+ * Anomaly: any object that is out of our target category and belongs to others.
+ * Classification: the process of determining object category by machine learning model(s)
  * Detection: the process of finding an object in an image by AI
  * Accuracy: the proportion of correct predicted categories in all predictions
 
