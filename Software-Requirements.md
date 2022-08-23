@@ -13,12 +13,12 @@ The scope of this document is as follows:
 
 ## 1.3 Definitions
 
- * Operator : a person who interact with software to get reports or manage software settings.
- * Dataset : set of categorized image obtained from various sources to train machine learning models.
- * Anomaly : object which type is match  with others category ??
- * Classification : process of determining object category by machine learning model(s)
- * Detection : process of finding an object in an image by AI
- * Accuracy : the proportion of correct predicted categories in all predictions
+ * Operator: a person who interacts with software to get reports or manage software settings.
+ * Dataset: a set of the categorized images obtained from various sources to train machine learning models.
+ * Anomaly: object which type is matched with others category ??
+ * Classification: process of determining object category by machine learning model(s)
+ * Detection: the process of finding an object in an image by AI
+ * Accuracy: the proportion of correct predicted categories in all predictions
 
 ## 1.4 Overview
 
@@ -26,13 +26,13 @@ The scope of this document is as follows:
 # 2 Overall description
 
 ## 2.1 Non functional Requirements
-* Reliability: how dependable the system is.
+* Reliability: specify the factors required to establish the required reliability of the software system at the time of delivery
 * Maintainability: specify attributes of software that relate to the ease of maintenance of the software itself.
 
 ## 2.2 Functional Requirements
-* Object category has to be determined at the end of line ( 7 type for plastics: PET, HDPE, PVC, LDPE, PP, PS, and glass , Aluminum and  Others.)
-* Object color has to be determined at the end of line (color category for each main type has to be defined)
-* Object position has to be determined through detection process
+* Object category has to be determined at the end of the line ( 7 types for plastics: PET, HDPE, PVC, LDPE, PP, PS, glass, Aluminum, and  Others.)
+* Object color has to be determined at the end of the line (color category for each main type has to be defined)
+* Object position has to be determined through the detection process
 
 ## 2.3 Performance Requirements
 * Frequency of line is 10 HZ, e.g. time of inference should be less than 100 ms
@@ -45,7 +45,7 @@ The scope of this document is as follows:
 * Detection Model has to be determined
 * Dataset should be transformed to an object detection format
 * A source model for transfer learning has to be selected
-* Two anomaly detectors should be modeled. One ought to perform detection task on raw data and there is a second detector on final dataset.
+* Two anomaly detectors should be modeled. One ought to perform a detection task on raw data and there is a second detector on the final dataset.
 * A threshold should be determined according to our purpose
 
 ## 2.6 Design constraints
@@ -69,4 +69,4 @@ The scope of this document is as follows:
 
 ## 2.10 Classification Requirements
 * Plastic objects have to be classified according to the type and color
-* A method to change the format of data should be determined according to classification model
+* A method to change the format of data should be determined according to the classification model
