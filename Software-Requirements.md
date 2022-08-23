@@ -51,12 +51,14 @@ The scope of this document is as follows:
 * Two anomaly detectors should be modeled. One ought to perform a detection task on raw data and there is a second detector on the final dataset.
 * A threshold should be determined according to our purpose
 
-## 2.6 Design constraints
-* GPU
-* Memory
+## 2.6 constraints
+* Nvidia Jetson board Nano(2GB RAM) is available.
+* Images(Video) captured by a CCD camera with specific resolution 
 
 ## 2.8 User interface
 * There should be an appropriate user interface for communication between operator and system
+* operator needs some real time reports from each category
+* user interface should be apprehensible for non IT-experts. 
 
 ## 2.9 Dataset Requirements
 * A database specific to our country should be collected
@@ -73,3 +75,6 @@ The scope of this document is as follows:
 ## 2.11 Classification Requirements
 * Plastic objects have to be classified according to the type and color
 * A method to change the format of data should be determined according to the classification model
+
+## 2.11 Deploy Requirements
+
