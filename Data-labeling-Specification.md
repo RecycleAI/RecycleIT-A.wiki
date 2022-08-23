@@ -54,16 +54,18 @@ Let's see how we can label our dataset:
 
 ![label](https://user-images.githubusercontent.com/110971938/185680341-248c9cb8-0edf-4134-9fe9-cc31c6e31cdb.png)
 
+There are different options for annotation recommended on this site including Semantic Segmentation with Polygon, masking, bounding boxes, and so on. 
 
 8. Click Save to save your project.
 
 ![save](https://user-images.githubusercontent.com/110971938/185680447-1364dd22-3c22-40cb-83dd-452cde854feb.png)
 
-According to the above picture, some of the icons are not available. It means that we should consider our project and requirements and then choose the appropriate labeling method.  
+According to the above picture, some of the icons are not available. It means that we should consider our project and requirements and then choose the appropriate labeling method. 
 ##
-Here we annotate a bottle with this labeling system:
 
-![temple](https://user-images.githubusercontent.com/110971938/185710037-5071fd3c-61da-4137-a950-4ab3a1c661ec.png)
+Here we annotate a bottle with Polygon annotation:
+
+![12](https://user-images.githubusercontent.com/110971938/186266494-3b17c64f-ba25-4715-92f4-5cde969b0adf.png)
 
 To know how to use this labeling system, take a look at this guide:
 https://www.youtube.com/watch?v=UUP_omOSKuc
