@@ -69,7 +69,8 @@ The scope of this document is as follows:
 * Dataset should be diverse
 
 ## 2.10 Labeling Requirements
-* Labeling process should be automated
+* label should clearly display information about type and color of data
+* The labeling method is performed by a high precision system and should preferably be automatic
 * Manual labeling have to be performed by Label Studio
 
 ## 2.11 Classification Requirements
