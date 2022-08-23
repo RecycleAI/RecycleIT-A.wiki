@@ -13,7 +13,7 @@ The scope of this document is as follows:
 
 ## 1.3 Definitions
 
- * Functional Requirements: Something the system must do. The functional requirement concept can also be understood through reviewing the system in terms of inputs and outputs. 
+ * Functional Requirements: Something the system must do. The functional requirement concept can also be understood by reviewing the system in terms of inputs and outputs. 
  * Non-Functional Requirements: Requirements that describe how the system works. Non functional requirements are focused on how the system goes about delivering a specific function.
  * Operator: a person who interacts with software to get reports or manage software settings.
  * Dataset: a set of the categorized images obtained from various sources to train machine learning models.
@@ -53,12 +53,12 @@ The scope of this document is as follows:
 
 ## 2.6 constraints
 * Nvidia Jetson board Nano(2GB RAM) is available.
-* Images(Video) captured by a CCD camera with specific resolution 
+* Images(Video) captured by a CCD camera with a specific resolution 
 
 ## 2.8 User interface
 * There should be an appropriate user interface for communication between operator and system
-* operator needs some real time reports from each category
-* user interface should be apprehensible for non IT-experts. 
+* operator needs some real-time reports from each category
+* user interface should be apprehensible for non-IT-experts. 
 
 ## 2.9 Dataset Requirements
 * A database specific to our country should be collected
@@ -69,9 +69,9 @@ The scope of this document is as follows:
 * Dataset should be diverse
 
 ## 2.10 Labeling Requirements
-* Label should clearly display information about type and color of data
+* Label should clearly display information about the type and color of data
 * The labeling method is performed by a high precision system and should preferably be automatic
-* Manual labeling have to be performed by Label Studio
+* Manual labeling has to be performed by Label Studio
 
 ## 2.11 Classification Requirements
 * Plastic objects have to be classified according to the type and color
