@@ -28,6 +28,7 @@ The scope of this document is as follows:
 ## 2.1 Non functional Requirements
 * Reliability: specify the factors required to establish the required reliability of the software system at the time of delivery
 * Maintainability: specify attributes of software that relate to the ease of maintenance of the software itself.
+* Availability: for how much of the time the system is available e.g. does it operate overnight, or every day of the year, or not.
 
 ## 2.2 Functional Requirements
 * Object category has to be determined at the end of the line ( 7 types for plastics: PET, HDPE, PVC, LDPE, PP, PS, glass, Aluminum, and  Others.)
