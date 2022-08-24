@@ -81,3 +81,4 @@ The scope of this document is as follows:
 * Some optimization needs to apply to the model like minimizing model compute cost or decreasing model complexity and tuning hyperparameters
 * The model should be deployed on the device with enough computing power and storage space
 * If to be found necessary, The model can be made available to other applications through API
+* Monitor the performance of the model 
