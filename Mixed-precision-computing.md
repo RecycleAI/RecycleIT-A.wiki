@@ -28,3 +28,9 @@ Reduced training time — training time was shown to be reduced by anywhere betw
 Reduced memory requirements — this freed up memory to increase other model elements, such as architecture size, batch size and input data size.
 
 also there is a [sample guide](https://www.tensorflow.org/guide/mixed_precision) for using  mixed precision technique in TensorFlow. 
+
+# tips to be follow out
+training optimization(time, memory, accuracy) or inference optimization?
+
+# usefull links
+[inference-optimization](https://towardsdatascience.com/inference-optimization-for-convolutional-neural-networks-e63b51b0b519)
