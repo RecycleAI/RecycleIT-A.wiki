@@ -77,5 +77,5 @@ The scope of this document is as follows:
 * Plastic objects have to be classified according to the type and color
 * A method to change the format of data should be determined according to the classification model
 
-## 2.11 Deploy Requirements
+## 2.12 Deploy Requirements
 
