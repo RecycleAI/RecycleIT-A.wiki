@@ -70,6 +70,46 @@ Here we annotate a bottle with Polygon annotation:
 To know how to use this labeling system, take a look at this guide:
 https://www.youtube.com/watch?v=UUP_omOSKuc
 
+Finally, we take a quick look at some formats in the Label Studio:
+
+- *JSON*
+
+List of items in raw JSON format stored in one JSON file. Use to export both the data and the annotations for a dataset. It's Label Studio Common Format
+
+- *JSON-MIN*
+
+List of items where only "from_name", "to_name" values from the raw JSON format are exported. Use to export only the annotations for a dataset.
+
+- *CSV*
+
+Results are stored as comma-separated values with the column names specified by the values of the "from_name" and "to_name" fields.
+
+- *TSV*
+
+Results are stored in tab-separated tabular file with column names specified by "from_name" "to_name" values
+
+- *COCO* (image segmentation, object detection)
+
+Popular machine learning format used by the COCO dataset for object detection and image segmentation tasks with polygons and rectangles.
+
+- *Pascal VOC XML* (image segmentation, object detection)
+
+Popular XML format used for object detection and polygon image segmentation tasks.
+
+- *YOLO format* (image segmentation, object detection)
+
+Popular TXT format is created for each image file. Each txt file contains annotations for the corresponding image file, that is object class, object coordinates, height & width.
+
+- *Brush labels to NumPy* (image segmentation)
+
+Export your brush labels as NumPy 2d arrays. Each label outputs as one image.
+
+- *Brush labels to PNG* (image segmentation)
+
+Export your brush labels as PNG images. Each label outputs as one image.
+
+
+***
 
 _**Automatic labeling**_
 
