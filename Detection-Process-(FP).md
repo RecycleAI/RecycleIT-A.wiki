@@ -14,7 +14,8 @@ Most annotation platforms support export at YOLO labeling format, providing one 
 * The results are as below:
 <img src="https://user-images.githubusercontent.com/47525115/188216688-4591885b-84f8-4c08-a608-b880cb789e0a.png" width="950">
 
-* The model also was tested on an object which was specific to Iran and the result is as below: (class 3 => PET)
+
+* The model was also tested on an object which was specific to Iran and the result is as below: (class 3 => PET)
 <img src="https://user-images.githubusercontent.com/47525115/188219163-af6c1834-3b71-43d9-bbf5-902a651e2a7f.jpg" width="350">
 
 
