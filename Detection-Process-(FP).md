@@ -10,7 +10,7 @@ Most annotation platforms support export at YOLO labeling format, providing one 
 * Data is divided into trainset (3.5k), test set(475), and validation set(718).
 * In the preprocessing stage, data has been resized to 416x416 pixels.
 * In order to augment the new dataset, the Roboflow website has been used. Augmentation is done in two fashions. First, the images have been rotated 15 degrees and then some of them have been blurred and infused into the dataset. 
-* The model then was trained on google colab with these parameters: img 416, batch 16, epochs 100. 
+* The model then was trained on google colab with these parameters: image size 416, batch 16, epochs 100. 
 * The results are as below:
 <img src="https://user-images.githubusercontent.com/47525115/188216688-4591885b-84f8-4c08-a608-b880cb789e0a.png" width="950">
 
