@@ -7,6 +7,8 @@ Most annotation platforms support export at YOLO labeling format, providing one 
 ### YOLOv5 model results on Kaggle dataset
 
 * The dataset used here is the Kaggle dataset which has 4 classes (Aluminium, Glass, PET, HDPE). It consists of over 4700 images of objects which are photographed on various backgrounds. The dataset is annotated as explained in the former part (.txt file).
+
+    https://www.kaggle.com/datasets/arkadiyhacks/drinking-waste-classification
 * Data is divided into trainset (3.5k), test set (475), and validation set (718).
 * In the preprocessing stage, data has been resized to 416x416 pixels.
 * In order to augment the new dataset, the Roboflow website has been used. Augmentation is done in two fashions. First, the images have been rotated 15 degrees and then some of them have been blurred and infused into the dataset. 
