@@ -33,7 +33,7 @@ There are two common methods for labeling:
 - Manual
 - Automatic
 ##
-_**Manual labeling system**_
+# Manual labeling system
 
 Here we utilize Label Studio (https://labelstud.io/) which is one of the most flexible data annotation tools for labeling and exploring multiple types of data. we enjoy performing different types of labeling with many data formats.
 
@@ -111,7 +111,22 @@ Export your brush labels as PNG images. Each label outputs as one image.
 
 ***
 
-_**Automatic labeling**_
+Apart from this method, we prioritize automatic labeling, because as it is blindingly clear for large datasets the above method is time-consuming and expensive, so it is advisable to establish and develop methods for the automatic sorting of data.
 
-Apart from this method, we prioritize automatic labeling, because as it is blindingly clear for large datasets the above method squanders time as well as energy.
+# Automatic labeling
+
+***
+
+The most difficult challenge in the waste management is complex, and not unified guidelines regarding segregation rules.
+However, in recent years machine learning (ML) based systems that can support or fully cover sorting processes were implemented, accelerating this procedure as a result. In this project, one of the state-of-the-art deep learning (DL) model is implemented to assign proper class based on the photo and the garbage is moved to the appropriate bottom container.
+
+There are different detection models, but our aim is to find an extremly precise model with 98% accuracy for Pet and 95% for other groups and in this regard, without a doubt, Yolov5 families stand out from detection model.
+
+![yolo1](https://user-images.githubusercontent.com/110971938/188289630-09d95028-79e6-4a9e-9996-d37baa493d53.png)
+
+Here is a plot to make a clear comparison between Yolov5 and EfficientDet in terms of speed and accuracy
+
+![yolo3](https://user-images.githubusercontent.com/110971938/188289625-bffd4ffd-9d8e-4f1d-bb2f-21c912975a3d.png)
+
+
 
