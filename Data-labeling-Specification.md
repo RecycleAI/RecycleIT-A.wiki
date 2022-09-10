@@ -120,7 +120,7 @@ Apart from this method, we prioritize automatic labeling, because as it is blind
 The most difficult challenge in the waste management is complex, and not unified guidelines regarding segregation rules.
 However, in recent years machine learning (ML) based systems that can support or fully cover sorting processes were implemented, accelerating this procedure as a result. In this project, one of the state-of-the-art deep learning (DL) model is implemented to assign proper class based on the photo and the garbage is moved to the appropriate bottom container.
 
-There are different detection models, but our aim is to find an extremly precise model with 98% accuracy for Pet and 95% for other groups and in this regard, without a doubt, Yolov5 families stand out from detection model.
+There are different detection models, but our aim is to find an extremely precise model with 98% accuracy for Pet and 95% for other groups and in this regard, without a doubt, Yolov5 families stand out from detection models.
 
 ![yolo1](https://user-images.githubusercontent.com/110971938/188289630-09d95028-79e6-4a9e-9996-d37baa493d53.png)
 
@@ -128,5 +128,12 @@ Here is a plot to make a clear comparison between Yolov5 and EfficientDet in ter
 
 ![yolo3](https://user-images.githubusercontent.com/110971938/188289625-bffd4ffd-9d8e-4f1d-bb2f-21c912975a3d.png)
 
+
+***
+How Automatic Labeling works?
+To answer this question we should follow some major steps in order:
+1. Data Preprocessing
+2. Model Training
+3. Detection(labeling and bounding box)
 
 
