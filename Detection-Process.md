@@ -4,11 +4,12 @@ Most annotation platforms support export at YOLO labeling format, providing one 
 
 (object-class-ID) (X center) (Y center) (Box width) (Box height)
 
-### YOLOv5 model results on Kaggle dataset
-
+### YOLOv5s model results on Kaggle dataset
+Here is the github for this model. https://github.com/ultralytics/yolov5
 * The dataset used here is the Kaggle dataset which has 4 classes (Aluminium, Glass, PET, HDPE). It consists of over 4700 images of objects which are photographed on various backgrounds. The dataset is annotated as explained in the former part (.txt file).
 
     https://www.kaggle.com/datasets/arkadiyhacks/drinking-waste-classification
+* The small model of yolov5 has been used.
 * Data is divided into trainset (3.5k), test set (475), and validation set (718).
 * In the preprocessing stage, data has been resized to 416x416 pixels.
 * In order to augment the new dataset, the Roboflow website has been used. Augmentation is done in two fashions. First, the images have been rotated 15 degrees and then some of them have been blurred and infused into the dataset. 
@@ -25,7 +26,21 @@ And here are the metrics:
 
 
 
-### YOLOR model results on Kaggle dataset
-The next step is about trying the YOLOR model on the same dataset in order to compare the results with the YOLOv5 model in the local environment.
+### YOLOv7 model results on Kaggle dataset
+Here is the github for this model. https://github.com/WongKinYiu/yolov7
+* The labeling format for yolov7 is the same as yolov5.
+* Kaggle dataset was used again in order to compare the results with yolov5s.
+* Data is divided into trainset (3.5k), test set (475), and validation set (718).
+* In the preprocessing stage, data has been resized to 416x416 pixels.
+* In order to augment the new dataset, the Roboflow website has been used. Augmentation is done in two fashions. First, the images have been rotated 15 degrees and then some of them have been blurred and infused into the dataset. 
+* The model then was trained on google colab with these parameters: image size 416, batch 32, epochs 50, workers 8. 
+* A pre-trained model weights have been used in the training process. 
+* The results for loss are as below:
+<img src="https://user-images.githubusercontent.com/47525115/189493794-27c57f5c-3b8f-4f17-803a-6b50a8be4561.png" width="600">
+
+And here are the metrics:
+
+<img src="https://user-images.githubusercontent.com/47525115/189493828-2ed94a03-3ced-46bd-bd2f-5172fa2423e5.png" width="400">
+
 
 
