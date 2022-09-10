@@ -164,3 +164,5 @@ by https://github.com/WongKinYiu
 | **YOLOR-S<sup>4</sup>**<sub>S2D</sub> | 640 | **36.9%** | **55.3%** | **39.7%** | **18.1%** | **41.9%** | **50.4%** | 16G | [weights](https://drive.google.com/file/d/1rFoRk1ZoKvE8kbxAl2ABBy6m9Zl6_k4Y/view?usp=sharing) |  |
 | **YOLOR-S<sup>4</sup>**<sub>DWT</sub> | 640 | **37.0%** | **55.3%** | **39.9%** | **18.4%** | **41.9%** | **51.0%** | 16G | [weights](https://drive.google.com/file/d/1IZ1ix1hwUjEMcCMpl67CHQp98XOjcIsv/view?usp=sharing) |  |
 |  |  |  |  |  |  |  |  |  |
+
+<img src="https://user-images.githubusercontent.com/47525115/189485588-28e91f9e-dabc-43be-8210-667b4efc38d1.JPG"  width="850">
