@@ -169,3 +169,4 @@ by https://github.com/WongKinYiu
 <img src="https://user-images.githubusercontent.com/47525115/189485588-28e91f9e-dabc-43be-8210-667b4efc38d1.JPG"  width="850">
 
 ## Label and image format of yolo models
+Yolov7 and Yolov5 labels should be in text format and images should be in jpg format.
