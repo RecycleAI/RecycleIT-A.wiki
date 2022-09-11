@@ -131,9 +131,21 @@ Here is a plot to make a clear comparison between Yolov5 and EfficientDet in ter
 
 ***
 How Automatic Labeling works?
+Yolov5 models requires two addittional 
 To answer this question we should follow some major steps in order:
+1. train initial model on a almost large dataset
+2. detect unlabeled data to 
 1. Data Preprocessing
 2. Model Training
 3. Detection(labeling and bounding box)
 
+The automatic labeling system would work properly if seeing too much different data. To do that, first, we collect over 4700 images from the Drinking Waste Classification of the Kaggle site with four classes (Alu Can, Glass, HDPE, and PET). In the second step, some augmentation applies to data to improve detection. After 100 epochs on 3500 training images which take about 240 minutes, we achieve the following results on 718 validation data: :
 
+![tabel1](https://user-images.githubusercontent.com/110971938/189517126-ea8b99f5-46bf-4ad5-8e78-922f216fc067.png)
+
+The above result obtains from pre-train weights of yolov5 models on the coco dataset with 28. Additionally, in the same condition, we use the weights of deep plastic (https://github.com/gautamtata/DeepPlastic )with one class and mAP=0.856 are used for transfer learning as well. As you can see in just 63 minutes we achieve a similar result.
+
+![tabel2](https://user-images.githubusercontent.com/110971938/189517175-a4f2b0fe-5b3b-43c3-ac10-642da4086b8d.png)
+
+
+Although the above results are eye-catching enough, the model still needs to be improved to distinguish better all types of our data in various positions. Therefore, the following work specifically focuses on higher accuracy on a larger dataset.
