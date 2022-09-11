@@ -16,13 +16,14 @@ Python Enhancement Proposal 8 or PEP 8 is a comprehensive styling guide for your
 * You can line up wrapped elements in parentheses vertically or with a hanging indent.
 
 Example:
-####4 space indent
+4 space indent
 def hello(var):
     print(var)
-####vertical alignment
+
+vertical alignment
 example2 = function(first_var, second_var,
                     third_Var, fourth_var)
-####hanging indent
+hanging indent
 example3 = function(
     first_var, second_var,
     third_var, fourth_var)
@@ -30,12 +31,12 @@ example3 = function(
 1. You can use similar workflows for conditionals that either go too long or you want to be a continuation line. You can use parenthesis after a two-character keyword will allow the indentation to be automatic when going to a new line. This can be useful for long conditional statements, such as an if statement. For nested statements you can choose to have no extra indentation, comment your indentation details, or add extra indentation.
 2. You can line the closing punctuation (brace, bracket, or parenthesis) up with the first character of the last line or the first character that starts the multiline expression that is not whitespace.
 
-####last line, first character
+last line, first character
 new_list = [
     'one', 'two', 'three',
     'four', 'five', 'six'
     ]
-#### first line, first character
+first line, first character
 new_list = [
     'one', 'two', 'three',
     'four', 'five', 'six'
