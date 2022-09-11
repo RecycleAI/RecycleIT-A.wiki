@@ -107,6 +107,7 @@ Although Python has some inconsistencies in the Python library with naming conve
 Overriding Principle is where you should reflect usage rather than implementation for your public aspects of your APIs.
 
 There are multiple Naming Styles you can choose from. Remember to be descriptive. You can also use prefixes to group names together.
+
 ![3](https://user-images.githubusercontent.com/81348813/189521164-71ddc7dd-32ad-4427-ac85-80ac9cd17ba7.JPG)
 
 
@@ -118,6 +119,7 @@ There are multiple Naming Styles you can choose from. Remember to be descriptive
 * Double leading and trailing underscores are “magic" objects or attributes in the user’s namespace.
 
 ### Names to avoid:
+
 ![4](https://user-images.githubusercontent.com/81348813/189521178-ceeb5afa-75ef-409d-9861-94e7f94f0f7e.JPG)
 
 
