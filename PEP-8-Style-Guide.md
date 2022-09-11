@@ -16,22 +16,15 @@ Python Enhancement Proposal 8 or PEP 8 is a comprehensive styling guide for your
 * You can line up wrapped elements in parentheses vertically or with a hanging indent.
 
 Example:
+
 ![1](https://user-images.githubusercontent.com/81348813/189521114-f5bc3cc9-fe4f-48ab-a9dd-865c9dd29c58.JPG)
 
 
 1. You can use similar workflows for conditionals that either go too long or you want to be a continuation line. You can use parenthesis after a two-character keyword will allow the indentation to be automatic when going to a new line. This can be useful for long conditional statements, such as an if statement. For nested statements you can choose to have no extra indentation, comment your indentation details, or add extra indentation.
 2. You can line the closing punctuation (brace, bracket, or parenthesis) up with the first character of the last line or the first character that starts the multiline expression that is not whitespace.
 
-last line, first character
-new_list = [
-    'one', 'two', 'three',
-    'four', 'five', 'six'
-    ]
-first line, first character
-new_list = [
-    'one', 'two', 'three',
-    'four', 'five', 'six'
-]
+![2](https://user-images.githubusercontent.com/81348813/189521143-7d8844a8-0cd2-479f-8101-9614c315ae11.JPG)
+
 
 
 ## Tabs & Spaces
@@ -114,15 +107,9 @@ Although Python has some inconsistencies in the Python library with naming conve
 Overriding Principle is where you should reflect usage rather than implementation for your public aspects of your APIs.
 
 There are multiple Naming Styles you can choose from. Remember to be descriptive. You can also use prefixes to group names together.
-b  
-B  
-lowercase  
-lower_case_underscore
-UPPERCASE
-UPPER_CASE_UNDERSCORE
-CamelCase
-mixedCase
-Cap_words_Underscore # not recommended 
+![3](https://user-images.githubusercontent.com/81348813/189521164-71ddc7dd-32ad-4427-ac85-80ac9cd17ba7.JPG)
+
+
 
 ## Prescriptive Naming Conventions
 * Single leading underscore: weak and not recommended unless for internal use.
@@ -131,11 +118,9 @@ Cap_words_Underscore # not recommended
 * Double leading and trailing underscores are “magic" objects or attributes in the user’s namespace.
 
 ### Names to avoid:
+![4](https://user-images.githubusercontent.com/81348813/189521178-ceeb5afa-75ef-409d-9861-94e7f94f0f7e.JPG)
 
-# try not to use.
-l  # lowercase L
-O  # uppercase o
-I  # uppercase I
+
 
 ### ASCII Compatibility:
 
