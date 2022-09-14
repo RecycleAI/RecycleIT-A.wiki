@@ -20,3 +20,5 @@ Sparsification is the process of taking a trained deep learning model and removi
 
 The DeepSparse Platform builds on top of sparsification enabling you to easily apply the techniques to your datasets and models using recipe-driven approaches.
 Recipes are YAML or Markdown files that SparseML uses to easily define and control the sparsification of a model. Recipes consist of a series of Modifiers that can influence the training process in different ways.
+
+![](https://docs.neuralmagic.com/docs/source/sparsification/flow-overview.svg)
