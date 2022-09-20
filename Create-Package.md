@@ -15,8 +15,9 @@ In this section we will learn how to build your first **pypi package**
 	
 4. Install the required packages with _pip_ or _pip3_
 
-    - **Setuptools**  
-    - **Twine**
+    - **Setuptools** : Setuptools is a package development process library designed for creating and distributing Python packages.  
+
+    - **Twine** :  The Twine package provides a secure, authenticated, and verified connection between your system and PyPi over HTTPS
     
 
 
