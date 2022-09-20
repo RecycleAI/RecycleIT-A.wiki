@@ -1,47 +1,54 @@
 ## In this section we will learn how to build your first **pypi package**
+# Basic Calculator(calculatorfirstversion)
+***
+This calculator is a basic version of a calculation that can perform simple arithmetic operations including Addition, Subtraction, Multiplication, Division, Modulus, Exponentiation, and Floor division. The name of functions are as below
 
-1. Create a package (an __init__.py inside)
-2. Make LICENCE.txt file in root folder
-To see MTI Licence open http://opensource.org/licenses/MIT
-Note : Set year and replace <COPYRIGHT HOLDER> with author name and leave the rest of file as exist
-Copyright <YEAR> <COPYRIGHT HOLDER>
-....
 
-Let's jump to next step... 
+> **Addition : add_numbers**
 
-3. Create setup.py file 
+> **Subtraction : sub_numbers**
 
-setuptools.setup(name='......',
-      version='0.1',
-      description='Python Distribution Utilities',
-      author='.....',
-      author_email='......',
-      packages=setuptools.find_packages(),
-      classifiers=[
-          "Programming Language :: Python :: 3",
-           "License :: OSI Approved :: MIT License",
-           "Operating System :: OS Independent",
-],
-     )
- 4. Install the required packages
+> **Multiplication : mult_numbers**
+
+> **Division : div_numbers**
+
+> **Modulus : mod_numbers**
+
+> **Exponentiation : squ_number**
+
+> **Floor division : fdiv_numbers**
+
+---
+---
+
 ## To build your first pypi package 
 
 1. Create a package
-2. Make LICENCE.txt file
-3. Create setup.py file 
-4. Install the required packages 
+    - Prepare your code to share
+    - Create the **__init__.py** file
 
-    - Setuptools
-    - Wheel : pip install setuptools wheel
-    - Twine:  pip install twine
-    - Tqdm :  pip install tqdm
+2. Create the **License** and **README** files
+    - License.txt will tell users the terms and conditions under which they can use your package. 
+    Go to   and copy and past into your file the [MIT license](https://opensource.org/licenses/MIT)
 
-5. Run the command to create **_whI_** file : 
+    - README.md will simply tell users what your package is
 
-> python setup.py bdist_wheel
+3. Create **setup.py** file 
+	
+4. Install the required packages with _pip_ or _pip3_
+
+    - **Setuptools**  
+    - **Twine**
+    
 
 
-6. Register Yourself
+5. Run the command to generate your source distribution : 
+
+> python setup.py sdist bdist_wheel
+
+![image](https://user-images.githubusercontent.com/110971938/191264212-9534c9e2-9c6c-4857-8ad1-ec36449be1ad.png)
+
+6. Register yourself
 > https://pypi.org/account/register
 
 7. Run the command to upload package :
@@ -50,4 +57,5 @@ setuptools.setup(name='......',
 
 
 8. Test the package  
-> pip install    _packagename_
+> pip install   _packagename_
+
