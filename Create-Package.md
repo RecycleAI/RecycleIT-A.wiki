@@ -1,27 +1,5 @@
 In this section we will learn how to build your first **pypi package**
-### Basic Calculator(calculatorfirstversion)
-***
-This calculator is a basic version of a calculation that can perform simple arithmetic operations including Addition, Subtraction, Multiplication, Division, Modulus, Exponentiation, and Floor division. The name of functions are as below
-
-
-> **Addition : add_numbers**
-
-> **Subtraction : sub_numbers**
-
-> **Multiplication : mult_numbers**
-
-> **Division : div_numbers**
-
-> **Modulus : mod_numbers**
-
-> **Exponentiation : squ_number**
-
-> **Floor division : fdiv_numbers**
-
----
----
-
-## To build your first pypi package 
+## Build your first pypi package 
 
 1. Create a package
     - Prepare your code to share
