@@ -72,41 +72,21 @@ https://www.youtube.com/watch?v=UUP_omOSKuc
 
 Finally, we take a quick look at some formats in the Label Studio:
 
-- *JSON*
-
-List of items in raw JSON format stored in one JSON file. Use to export both the data and the annotations for a dataset. It's Label Studio Common Format
-
-- *JSON-MIN*
-
-List of items where only "from_name", "to_name" values from the raw JSON format are exported. Use to export only the annotations for a dataset.
-
-- *CSV*
-
-Results are stored as comma-separated values with the column names specified by the values of the "from_name" and "to_name" fields.
-
-- *TSV*
-
-Results are stored in tab-separated tabular file with column names specified by "from_name" "to_name" values
-
-- *COCO* (image segmentation, object detection)
+>- *COCO* (image segmentation, object detection)  [x_min, y_min, width, height]
 
 Popular machine learning format used by the COCO dataset for object detection and image segmentation tasks with polygons and rectangles.
 
-- *Pascal VOC XML* (image segmentation, object detection)
+>- *Pascal VOC XML* (image segmentation, object detection) [x_min, y_min, x_max, y_max]
 
 Popular XML format used for object detection and polygon image segmentation tasks.
 
-- *YOLO format* (image segmentation, object detection)
+>- *YOLO format* (image segmentation, object detection) [x_center, y_center, width, height]
 
 Popular TXT format is created for each image file. Each txt file contains annotations for the corresponding image file, that is object class, object coordinates, height & width.
 
-- *Brush labels to NumPy* (image segmentation)
+>- *Brush labels to NumPy* (image segmentation)
 
 Export your brush labels as NumPy 2d arrays. Each label outputs as one image.
-
-- *Brush labels to PNG* (image segmentation)
-
-Export your brush labels as PNG images. Each label outputs as one image.
 
 
 ***
@@ -118,9 +98,9 @@ Apart from this method, we prioritize automatic labeling, because as it is blind
 ***
 
 The most difficult challenge in the waste management is complex, and not unified guidelines regarding segregation rules.
-However, in recent years machine learning (ML) based systems that can support or fully cover sorting processes were implemented, accelerating this procedure as a result. In this project, one of the state-of-the-art deep learning (DL) model is implemented to assign proper class based on the photo and the garbage is moved to the appropriate bottom container.
+However, in recent years machine learning (ML) based systems that can support or fully cover sorting processes were implemented, accelerating this procedure as a result.  In this project, one of the state-of-the-art deep learning (DL) models are implemented to assign proper class based on the photo, and the garbage is moved to the appropriate bottom container.
 
-There are different detection models, but our aim is to find an extremely precise model with 98% accuracy for Pet and 95% for other groups and in this regard, without a doubt, Yolov5 families stand out from detection models.
+There are different detection models, but our aim is to find an extremely precise model with 98% accuracy for Pet and 95% for other groups and in this regard, without a doubt, Yolov5 families stand out from other detection models.
 
 ![yolo1](https://user-images.githubusercontent.com/110971938/188289630-09d95028-79e6-4a9e-9996-d37baa493d53.png)
 
@@ -143,17 +123,24 @@ Here is a plot to make a clear comparison between Yolov5 and EfficientDet in ter
 
 6. Background images. Background images are images with no objects that are added to a dataset to reduce False Positives (FP). We recommend about 0-10% background images to help reduce FPs (COCO has 1000 background images for reference, 1% of the total).
 
-How Automatic Labeling works?
+***
+### How Automatic Labeling works?
+
+The automatic labeling system would work properly if seeing too much different data. To do that, first, we collect 4817 images from the Drinking Waste Classification of the Kaggle site with four classes (Alu Can, Glass, HDPE, and PET). In the second step, yolov5 augmentations are applied to data to improve detection. After 52 epochs on 3854 training images (80% of data), we achieve the following results on 963 validation data:
 
 
+![Screenshot_2022-10-24_00-19-19](https://user-images.githubusercontent.com/110971938/197417583-6727eb75-c368-4eba-8865-38d4d9d54236.png)
 
-The automatic labeling system would work properly if seeing too much different data. To do that, first, we collect over 4700 images from the Drinking Waste Classification of the Kaggle site with four classes (Alu Can, Glass, HDPE, and PET). In the second step, some augmentation applies to data to improve detection. After 100 epochs on 3500 training images which take about 240 minutes, we achieve the following results on 718 validation data: :
+The above result obtains from pre-train weights of yolov5 models on the coco dataset with 28. 
 
-![tabel1](https://user-images.githubusercontent.com/110971938/189517126-ea8b99f5-46bf-4ad5-8e78-922f216fc067.png)
+Another experiment has also been conducted on this dataset under the same condition except for weights of deep plastic (https://github.com/gautamtata/DeepPlastic )with one class used for transfer learning.
 
-The above result obtains from pre-train weights of yolov5 models on the coco dataset with 28. Additionally, in the same condition, we use the weights of deep plastic (https://github.com/gautamtata/DeepPlastic )with one class and mAP=0.856 are used for transfer learning as well. As you can see in just 63 minutes we achieve a similar result.
+![Screenshot_2022-10-24_00-49-49](https://user-images.githubusercontent.com/110971938/197418869-3e70f0ef-f0d6-4333-9abe-58bb28c7cc89.png)
 
-![tabel2](https://user-images.githubusercontent.com/110971938/189517175-a4f2b0fe-5b3b-43c3-ac10-642da4086b8d.png)
+
+Following that, the weights from the above training are used to detect unseen data collected from the telegram bot.
+
+
 
 
 Although the above results are eye-catching enough, the model still needs to be improved to distinguish better all types of our data in various positions. Therefore, the following work specifically focuses on higher accuracy on a larger dataset.
