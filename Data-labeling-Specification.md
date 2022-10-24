@@ -131,11 +131,21 @@ The automatic labeling system would work properly if seeing too much different d
 
 ![Screenshot_2022-10-24_00-19-19](https://user-images.githubusercontent.com/110971938/197417583-6727eb75-c368-4eba-8865-38d4d9d54236.png)
 
-The above result obtains from pre-train weights of yolov5 models on the coco dataset with 28. 
+![results-yolov5](https://user-images.githubusercontent.com/110971938/197622831-bbd93624-dcac-48f9-8939-56b4d0d49375.png)
+
+The above result obtains from pre-train weights of yolov5 models on the coco dataset with 28 classes. 
+
+
+***
+
 
 Another experiment has also been conducted on this dataset under the same condition except for weights of deep plastic (https://github.com/gautamtata/DeepPlastic )with one class used for transfer learning.
 
 ![Screenshot_2022-10-24_00-49-49](https://user-images.githubusercontent.com/110971938/197418869-3e70f0ef-f0d6-4333-9abe-58bb28c7cc89.png)
+
+
+![results-trash](https://user-images.githubusercontent.com/110971938/197622871-8c338324-1501-417f-ac7b-0f3918801f17.png)
+
 
 
 Following that, the weights from the above training are used to detect unseen data collected from the telegram bot.
