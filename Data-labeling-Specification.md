@@ -126,7 +126,7 @@ Here is a plot to make a clear comparison between Yolov5 and EfficientDet in ter
 ***
 ### How Automatic Labeling works?
 
-The automatic labeling system would work properly if seeing too much different data. To do that, first, we collect 4817 images from the Drinking Waste Classification of the Kaggle site with four classes (Alu Can, Glass, HDPE, and PET). In the second step, yolov5 augmentations are applied to data to improve detection. After 52 epochs on 3854 training images (80% of data), we achieve the following results on 963 validation data:
+The automatic labeling system would work properly if seeing too much different data. To do that, first, we collect 4817 images from the Drinking Waste Classification of the Kaggle site with four classes (Alu Can, Glass, HDPE, and PET). In the second step, yolov5 augmentations are applied to data to improve detection. After 52 epochs on 3854 training images and 1% background images(80% of data), we achieve the following results on 963 validation data:
 
 
 ![Screenshot_2022-10-24_00-19-19](https://user-images.githubusercontent.com/110971938/197417583-6727eb75-c368-4eba-8865-38d4d9d54236.png)
