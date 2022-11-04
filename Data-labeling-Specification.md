@@ -109,21 +109,6 @@ Here is a plot to make a clear comparison between Yolov5 and EfficientDet in ter
 ![yolo3](https://user-images.githubusercontent.com/110971938/188289625-bffd4ffd-9d8e-4f1d-bb2f-21c912975a3d.png)
 
 
-***
-## Dataset
-1. Images per class. ≥1.5k images per class
-
-2. Instances per class. ≥10k instances (labeled objects) per class total
-
-3. Image variety. Must be representative of deployed environment. For real-world use cases we recommend images from different times of day, different seasons, different weather, different lighting, different angles, different sources (scraped online, collected locally, different cameras) etc.
-
-4. Label consistency. All instances of all classes in all images must be labelled. Partial labeling will not work.
-
-5. Label accuracy. Labels must closely enclose each object. No space should exist between an object and it's bounding box. No objects should be missing a label.
-
-6. Background images. Background images are images with no objects that are added to a dataset to reduce False Positives (FP). We recommend about 0-10% background images to help reduce FPs (COCO has 1000 background images for reference, 1% of the total).
-
-***
 ### How Automatic Labeling works?
 
 The automatic labeling system would work properly if seeing too much different data. To do that, first, we collect 4817 images from the Drinking Waste Classification of the Kaggle site with four classes (Alu Can, Glass, HDPE, and PET). In the second step, yolov5 augmentations are applied to data to improve detection. After 52 epochs on 3854 training images and 1% background images(80% of data), we achieve the following results on 963 validation data:
@@ -146,9 +131,10 @@ Another experiment has also been conducted on this dataset under the same condit
 ![results-trash](https://user-images.githubusercontent.com/110971938/197622871-8c338324-1501-417f-ac7b-0f3918801f17.png)
 
 
-
 Following that, the weights from the above training are used to detect unseen data collected from the telegram bot.
+all the images went through augmentation process with Torch
 
+![11](https://user-images.githubusercontent.com/110971938/200075801-706c0479-ff0e-4879-9e7a-5aa894102edc.jpg)
 
 
 
