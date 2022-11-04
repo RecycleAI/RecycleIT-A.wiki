@@ -1,5 +1,5 @@
 In this section we will learn how to build your first **pypi package**
-## Build your first pypi package 
+## Build your pypi package 
 
 1. Create a package
     - Prepare your code to share
