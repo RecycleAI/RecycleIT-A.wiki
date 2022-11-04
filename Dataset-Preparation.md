@@ -31,7 +31,7 @@ Example train_batch0.jpg on COCO128 dataset with Blur, MedianBlur and ToGray. Se
 
 Note these Albumentations operations run in addition to the YOLOv5 hyperparameter augmentations, i.e. defined in [hyp.scratch.yaml](https://github.com/ultralytics/yolov5/blob/master/data/hyps/hyp.scratch.yaml).
 
-### Background Images
+## Background Images
 As we talked above, some images which are lacked related object have been given to reduce Recall.
 
 ![2](https://user-images.githubusercontent.com/110971938/200078330-73a44d10-3609-4e5b-ac87-3c2b6b3ef36a.jpeg)
