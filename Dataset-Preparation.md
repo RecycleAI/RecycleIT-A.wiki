@@ -18,8 +18,10 @@ photo from our dataset
 
 ## Augmentation
 Here  we utilize two main packages for augmenting our dataset:
-1. Torch   2. Albumentation
-Apart from this,YOLOv5 is fully integrated with Albumentations, a popular open-source image augmentation package. Albumentations transforms will be automatically apply during YOLOv5 training if albumentations>=1.0.3 is installed in your environment.
+> 1. Torch  
+> 2. Albumentation
+
+YOLOv5 is fully integrated with Albumentations, a popular open-source image augmentation package. Albumentations transforms will be automatically apply during YOLOv5 training if albumentations>=1.0.3 is installed in your environment.
 
 Example train_batch0.jpg on COCO128 dataset with Blur, MedianBlur and ToGray. See the YOLOv5 Notebooks to reproduce:
 
@@ -27,6 +29,12 @@ Example train_batch0.jpg on COCO128 dataset with Blur, MedianBlur and ToGray. Se
 
 ![Augment640](https://user-images.githubusercontent.com/110971938/200050107-2c18bfd0-4639-400a-b75b-9050c8a9840b.jpg)
 
+Note these Albumentations operations run in addition to the YOLOv5 hyperparameter augmentations, i.e. defined in [hyp.scratch.yaml](https://github.com/ultralytics/yolov5/blob/master/data/hyps/hyp.scratch.yaml).
 
+### Background Images
+As we talked above, some images which are lacked related object have been given to reduce Recall.
+
+![2](https://user-images.githubusercontent.com/110971938/200078330-73a44d10-3609-4e5b-ac87-3c2b6b3ef36a.jpeg)
+![3](https://user-images.githubusercontent.com/110971938/200078339-a9b6b4af-420e-4bae-a12d-58ae7d024a55.jpg)
 
 
