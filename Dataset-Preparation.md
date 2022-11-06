@@ -18,7 +18,7 @@ photo from our dataset
 
 ## Augmentation
 Here  we utilize two main packages for augmenting our dataset:
-> 1. Torch  
+> 1. Torchvision  
 > 2. Albumentation
 
 YOLOv5 is fully integrated with Albumentations, a popular open-source image augmentation package. Albumentations transforms will be automatically apply during YOLOv5 training if albumentations>=1.0.3 is installed in your environment.
