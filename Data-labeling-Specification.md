@@ -110,8 +110,18 @@ Here is a plot to make a clear comparison between Yolov5 and EfficientDet in ter
 
 
 ### How Automatic Labeling works?
+Anyone who has worked with object detection knows that the labeling/annotation process is the hardest part. It is not difficult because it's complex like training a model, but because the process is very tedious and time-consuming.
+Considering this annoying bottleneck, We’ve created a simple (yet effective) [auto annotation tool with hub ](...) as well as detect.py yolov5 [auto annotation tool with detect.py ](...)to make this process easier. Although it doesn’t completely replace the manual annotation process, it help us to save a lot of time.
 
-The automatic labeling system would work properly if seeing too much different data. To do that, first, we collect 4817 images from the Drinking Waste Classification of the Kaggle site with four classes (Alu Can, Glass, HDPE, and PET). In the second step, yolov5 augmentations are applied to data to improve detection. After 52 epochs on 3854 training images and 1% background images(80% of data), we achieve the following results on 963 validation data:
+The auto annotation tool is based on the idea of a [semi-supervised architecture](https://machinelearningmastery.com/what-is-semi-supervised-learning/), where a model trained with a small amount of labeled data is used to produce the new labels for the rest of the dataset. As simple as that, the library uses an initial and simplified object detection model to generate the Txt files with the image annotations (considering the Yolo format(class_id, x_centre,  y_centre,  width,  height)). This process can be illustrated by the following image:
+
+![Screenshot_2022-11-06_10-12-54](https://user-images.githubusercontent.com/110971938/200158674-bed77bdd-89ca-4952-87cf-0351abef3376.png)
+
+The process of checking the label and box for each image is done on [roboflow](https://roboflow.com/) site. 
+
+**Train on initial dataset**
+
+The first dataset contains 4817 images from the Drinking Waste Classification of the Kaggle site with four classes (Alu Can, Glass, HDPE, and PET). In the training process, yolov5 [augmentations](https://github.com/RecycleAI/RecycleIT-A/wiki/Dataset-Preparation/_edit) are applied to data to increase data and improve detection. After 52 epochs on 3854 training images and 1% background images(80% of data), we achieve the following results on 963 validation data:
 
 ![22](https://user-images.githubusercontent.com/110971938/198742765-475003b5-380e-479a-ae35-cf09dedd7e0b.png)
 
