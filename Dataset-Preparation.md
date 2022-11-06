@@ -11,7 +11,7 @@ Most of the time good results can be obtained with no changes to the models or t
 
 5. Label accuracy. Labels must closely enclose each object. No space should exist between an object and it's bounding box. No objects should be missing a label.
 
-6. Background images. Background images are images with no objects that are added to a dataset to reduce False Positives (FP). We recommend about 0-10% background images to help reduce FPs (COCO has 1000 background images for reference, 1% of the total).
+6. Background images. Background images are images with no objects that are added to a dataset to reduce False Positives (FP). It is recommend that about 0-10% background images should be added to help reduce FPs (In this project we use 1% background images).
 
 ***
 photo from our dataset
@@ -23,11 +23,9 @@ Here  we utilize two main packages for augmenting our dataset:
 
 YOLOv5 is fully integrated with Albumentations, a popular open-source image augmentation package. Albumentations transforms will be automatically apply during YOLOv5 training if albumentations>=1.0.3 is installed in your environment.
 
-Example train_batch0.jpg on COCO128 dataset with Blur, MedianBlur and ToGray. See the YOLOv5 Notebooks to reproduce:
+Example train_batch0.jpg on our dataset:
 
-)
-
-![Augment640](https://user-images.githubusercontent.com/110971938/200050107-2c18bfd0-4639-400a-b75b-9050c8a9840b.jpg)
+![train_batch0](https://user-images.githubusercontent.com/110971938/200159531-3e67a5c3-9112-41b0-a3be-f97fc428fe75.jpg)
 
 Note these Albumentations operations run in addition to the YOLOv5 hyperparameter augmentations, i.e. defined in [hyp.scratch.yaml](https://github.com/ultralytics/yolov5/blob/master/data/hyps/hyp.scratch.yaml).
 
