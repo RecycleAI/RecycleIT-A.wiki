@@ -38,3 +38,17 @@ In this section we will learn how to build your first **pypi package**
 8. Test the package  
 > pip install   _packagename_
 
+### How to run python files without typing python
+Steps to follow to run your python code without typing **python filename.py**.
+
+You can simply run by typing filename if you follow these simple steps.
+
+**Step 1 : Add shebang line as first line in your python code**
+
+> #### !/usr/bin/python3
+This line tells about the location of interpreter.
+
+**Step 2 : Make your python file executable**
+
+In terminal, go to your directory where your python file is located and type the below command.
+> #### chmod +x filename.py
