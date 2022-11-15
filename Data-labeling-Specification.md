@@ -115,7 +115,8 @@ Considering this annoying bottleneck, We’ve created a simple (yet effective) [
 
 The auto annotation tool is based on the idea of a [semi-supervised architecture](https://machinelearningmastery.com/what-is-semi-supervised-learning/), where a model trained with a small amount of labeled data is used to produce the new labels for the rest of the dataset. As simple as that, the library uses an initial and simplified object detection model to generate the Txt files with the image annotations (considering the Yolo format(class_id, x_centre,  y_centre,  width,  height)). This process can be illustrated by the following image:
 
-![Screenshot_2022-11-06_10-12-54](https://user-images.githubusercontent.com/110971938/200158674-bed77bdd-89ca-4952-87cf-0351abef3376.png)
+![autolabel](https://user-images.githubusercontent.com/110971938/201921505-4d23d41f-d520-4921-812a-9be54a038ffb.png)
+
 
 The process of checking the label and box for each image is done on [roboflow](https://roboflow.com/) site. 
 
