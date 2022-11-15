@@ -45,10 +45,10 @@ You can simply run by typing filename if you follow these simple steps.
 
 **Step 1 : Add shebang line as first line in your python code**
 
-> #### !/usr/bin/python3
+>  !/usr/bin/python3
 This line tells about the location of interpreter.
 
 **Step 2 : Make your python file executable**
 
 In terminal, go to your directory where your python file is located and type the below command.
-> #### chmod +x filename.py
+>  chmod +x filename.py
