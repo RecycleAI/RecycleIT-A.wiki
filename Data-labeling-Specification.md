@@ -142,14 +142,11 @@ Another experiment has also been conducted on this dataset under the same condit
 ![results-trash](https://user-images.githubusercontent.com/110971938/197622871-8c338324-1501-417f-ac7b-0f3918801f17.png)
 
 Following that, the weights from the above training are used to detect unseen data collected from the telegram bot.
-All the images went through different augmentations including:
-    - torchvision.transforms.Resize((640,640)),
-    - torchvision.transforms.RandomHorizontalFlip(p=1),
-    - torchvision.transforms.RandomVerticalFlip(p=1),
-    - torchvision.transforms.RandomRotation(45),
-    - torchvision.transforms.RandomRotation(60),
-    - torchvision.transforms.ToTensor()
-The results are as follow: 
+All the images went through different augmentations, but we do not change color because it is the important item to help identifying images.
+
+Some of the results are as follow: 
+
+![Screenshot_2022-11-17_19-25-15](https://user-images.githubusercontent.com/110971938/202494657-53b9b326-fdaf-48af-84a6-6e32a8b7e0f1.png)
 
 
 
