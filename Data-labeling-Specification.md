@@ -142,12 +142,22 @@ Another experiment has also been conducted on this dataset under the same condit
 ![results-trash](https://user-images.githubusercontent.com/110971938/197622871-8c338324-1501-417f-ac7b-0f3918801f17.png)
 
 Following that, the weights from the above training are used to detect unseen data collected from the telegram bot.
-All the images went through different augmentations, but we do not change color because it is the important item to help identifying images.
+All the images went through different augmentations, but we do not change color because it is an important item to help identify images.
 
 Some of the results are as follow: 
 
 ![Screenshot_2022-11-17_19-25-15](https://user-images.githubusercontent.com/110971938/202494657-53b9b326-fdaf-48af-84a6-6e32a8b7e0f1.png)
 
+**Models Comparison**
+- Number of detected images
+
+![Screenshot_2022-11-17_19-32-39](https://user-images.githubusercontent.com/110971938/202496470-6fa92ca4-e738-458f-8a8a-164fb7f896e4.png)
+
+This shows considerable growth in the two last models. 
+
+- Additionally, the below table illustrates the comparison between models in terms of the percentage of IOU measures and correct detection for 7 images selected randomly
+  
+![Screenshot_2022-11-17_20-09-57](https://user-images.githubusercontent.com/110971938/202504992-e094fbd6-fafe-4414-b1f5-30194d683798.png)
 
 
 
