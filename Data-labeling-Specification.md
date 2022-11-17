@@ -134,7 +134,8 @@ The above result obtains from pre-train weights of yolov5 models on the coco dat
 ***
 
 
-Another experiment has also been conducted on this dataset under the same condition except for weights of deep plastic (https://github.com/gautamtata/DeepPlastic )with one class used for transfer learning.
+Another experiment has also been conducted on this dataset under the same condition except for weights of
+[deep plastic](https://github.com/gautamtata/DeepPlastic) with one class used for transfer learning.
 
 ![Screenshot_2022-10-24_00-49-49](https://user-images.githubusercontent.com/110971938/197418869-3e70f0ef-f0d6-4333-9abe-58bb28c7cc89.png)
 
